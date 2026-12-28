@@ -1,0 +1,53 @@
+html, body, div, img {
+margin: 0;
+padding: 0;
+}
+
+body {
+background-size: 19px 19px;
+background-image: linear-gradient(to right, grey 1px, transparent 1px),
+    linear-gradient(to bottom, grey 1px, transparent 1px);
+background-position: -4px, -5px;
+}
+
+.main {
+display: grid;
+max-width: 1500px;
+}
+
+.header {
+background-color: #bf0000;
+color: white;
+display: grid;
+margin: 10px 10px 0;
+padding: 10px 25px 10px;
+
+}
+
+#titleimg {
+overflow: hidden;
+width: 100%;
+}
+
+.content {
+margin: 0 15px 0;
+} /*alternate sections between transparent and pink*/
+
+section {
+backdrop-filter: blur(1px);
+background-color: rgba(255, 255, 255, 0.7);
+border: 5px dashed black;
+border-radius: 10px;
+padding: 3px 15px 3px;
+}
+
+.footer {
+background-color: maroon;
+color: white;
+padding: 0 15px 25px;
+
+a {
+color: pink;
+}
+
+}
